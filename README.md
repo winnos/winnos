@@ -1,3 +1,4 @@
+<pre>
 # Ta Hong Anh
 
 **Useful software. Repeatable work.**
@@ -6,7 +7,7 @@ Software engineer / systems builder.
 
 - **Working across:** products, systems, automation, agents
 - **Based in:** Hanoi, Vietnam
-- **Portfolio:** [portfolio.anhth.cc](https://portfolio.anhth.cc)
+- **Portfolio:** <a href="https://portfolio.anhth.cc">[portfolio.anhth.cc](https://portfolio.anhth.cc)</a>
 
 ## Experience
 
@@ -20,14 +21,15 @@ Software engineer / systems builder.
 
 ## Open source on GitHub
 
-### [Fogbow](https://github.com/winnos/fogbow)
+### <a href="https://github.com/winnos/fogbow">[Fogbow](https://github.com/winnos/fogbow)</a>
 
 A native macOS editor for TypeScript and JavaScript web projects, built in Rust with GPUI.
 
-### [agent-skills](https://github.com/winnos/agent-skills)
+### <a href="https://github.com/winnos/agent-skills">[agent-skills](https://github.com/winnos/agent-skills)</a>
 
 Agent skills for Claude Code, Codex, Grok and Devin: SEO and GEO without folklore, plus engineering skills that verify before they claim.
 
 ## Elsewhere on the web
 
-[LoyalFlow](https://loyalflow.cc): a publication about customer loyalty and retention.
+<a href="https://loyalflow.cc">[LoyalFlow](https://loyalflow.cc)</a>: a publication about customer loyalty and retention.
+</pre>
