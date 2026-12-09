@@ -1,12 +1,29 @@
 # Ta Hong Anh
 
-Software engineer / systems builder. These are the projects I have built and published.
+**Useful software. Repeatable work.**
 
-## Projects on GitHub
+Software engineer / systems builder.
+
+- **Working across:** products, systems, automation, agents
+- **Based in:** Hanoi, Vietnam
+- **Portfolio:** [portfolio.anhth.cc](https://portfolio.anhth.cc)
+
+## Experience
+
+- **2023-now:** Software Engineer / Engineering Lead, multi-tenant loyalty SaaS for eCommerce
+- **2021-now:** Software Engineer, SaaS products for eCommerce
+
+## How I work
+
+1. **Understand the whole flow.**
+2. **Make bounded changes.**
+3. **Ship with proof.**
+
+## Open source on GitHub
 
 ### [Fogbow](https://github.com/winnos/fogbow)
 
-A native macOS editor for TypeScript and JavaScript web projects, built in Rust. Edit code, search files, review Git changes, run project scripts, debug JavaScript and inspect test results in one window. It is a macOS-only pre-release, built from source.
+A native macOS editor for TypeScript and JavaScript web projects, built in Rust with GPUI.
 
 <a href="https://github.com/winnos/fogbow">
   <picture>
@@ -20,7 +37,6 @@ A native macOS editor for TypeScript and JavaScript web projects, built in Rust.
 
 Agent skills for Claude Code, Codex, Grok and Devin: SEO and GEO without folklore, plus engineering skills that verify before they claim.
 
-## Elsewhere
+## Elsewhere on the web
 
-- [LoyalFlow](https://loyalflow.cc): a publication about customer loyalty and retention. My own project, built on my own time.
-- More about me: [portfolio.anhth.cc](https://portfolio.anhth.cc)
+[LoyalFlow](https://loyalflow.cc): a publication about customer loyalty and retention.
