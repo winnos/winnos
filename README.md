@@ -24,14 +24,6 @@ Software engineer / systems builder.
 
 A native macOS editor for TypeScript and JavaScript web projects, built in Rust with GPUI.
 
-<a href="https://github.com/winnos/fogbow">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/winnos/fogbow/main/docs/images/completion-dark.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/winnos/fogbow/main/docs/images/completion-light.png">
-    <img src="https://raw.githubusercontent.com/winnos/fogbow/main/docs/images/completion-light.png" alt="TypeScript completion list and function signature in the editor">
-  </picture>
-</a>
-
 ### [agent-skills](https://github.com/winnos/agent-skills)
 
 Agent skills for Claude Code, Codex, Grok and Devin: SEO and GEO without folklore, plus engineering skills that verify before they claim.
