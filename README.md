@@ -6,7 +6,7 @@ Software engineer / systems builder. These are the projects I have built and pub
 
 ### [Fogbow](https://github.com/winnos/fogbow)
 
-A native macOS editor for TypeScript and JavaScript web projects, built in Rust. Edit code, search files, review Git changes, run project scripts, debug JavaScript and inspect test results in one window. Fogbow 0.1.0 is a macOS-only pre-release, built from source.
+A native macOS editor for TypeScript and JavaScript web projects, built in Rust. Edit code, search files, review Git changes, run project scripts, debug JavaScript and inspect test results in one window. It is a macOS-only pre-release, built from source.
 
 <a href="https://github.com/winnos/fogbow">
   <picture>
@@ -18,7 +18,7 @@ A native macOS editor for TypeScript and JavaScript web projects, built in Rust.
 
 ### [agent-skills](https://github.com/winnos/agent-skills)
 
-Ten agent skills for Claude Code, Codex, Grok and Devin: SEO and GEO without folklore, plus engineering skills that verify before they claim.
+Agent skills for Claude Code, Codex, Grok and Devin: SEO and GEO without folklore, plus engineering skills that verify before they claim.
 
 ## Elsewhere
 
