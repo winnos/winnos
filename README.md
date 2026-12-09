@@ -10,8 +10,7 @@ Software engineer / systems builder.
 
 ## Experience
 
-- **2023-now:** Software Engineer / Engineering Lead, multi-tenant loyalty SaaS for eCommerce
-- **2021-now:** Software Engineer, SaaS products for eCommerce
+- **2021-now:** Software Engineer on SaaS products for eCommerce; Engineering Lead on a multi-tenant loyalty SaaS since 2023
 
 ## How I work
 
